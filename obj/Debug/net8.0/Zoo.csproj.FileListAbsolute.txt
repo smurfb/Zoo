@@ -1,0 +1,14 @@
+/Users/mxw692/Documents/t4/Zoo/bin/Debug/net8.0/Zoo
+/Users/mxw692/Documents/t4/Zoo/bin/Debug/net8.0/Zoo.deps.json
+/Users/mxw692/Documents/t4/Zoo/bin/Debug/net8.0/Zoo.runtimeconfig.json
+/Users/mxw692/Documents/t4/Zoo/bin/Debug/net8.0/Zoo.dll
+/Users/mxw692/Documents/t4/Zoo/bin/Debug/net8.0/Zoo.pdb
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.AssemblyInfoInputs.cache
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.AssemblyInfo.cs
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.csproj.CoreCompileInputs.cache
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.dll
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/refint/Zoo.dll
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.pdb
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/Zoo.genruntimeconfig.cache
+/Users/mxw692/Documents/t4/Zoo/obj/Debug/net8.0/ref/Zoo.dll
